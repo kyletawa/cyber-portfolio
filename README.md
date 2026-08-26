@@ -19,47 +19,35 @@
 
 ---
 
-## 🔥 Featured Write-ups
+## 📂 Portfolio & Write-ups
 
-### [SoupeDecode 01 — Active Directory Compromise](security-assessments/active-directory-assessments/soupedecode-01.md)
-First full AD box completed. **Attack chain:** RID brute force → username-as-password spray → Kerberoasting → Pass-the-Hash.
-
-### [Whiterose — Web Attack Chain](security-assessments/web-application-assessments/whiterose.md)
-**Attack chain:** IDOR → EJS Server-Side Template Injection (SSTI) → RCE.
-
-### [Billing — CVE-2023-30258 Exploitation](security-assessments/web-application-assessments/billing-cve-2023-30258.md)
-MagnusBilling pre-auth command injection, escalated via fail2ban misconfiguration.
-
-### [Bricks Heist — CVE-2024-25600 (WordPress RCE)](security-assessments/web-application-assessments/bricks-heist-cve-2024-25600.md)
-WordPress plugin RCE, followed by cryptominer-infection forensics on the compromised host.
-
-### [HTB: Connected — FreePBX CVE-2025-57819](security-assessments/network-penetration-testing/htb-connected.md)
-Pre-auth SQL injection → cron-based webshell → `fwconsole` privilege escalation. First box rooted end-to-end by an autonomous pentesting agent I built and operate (Hermes/Selene).
-
-### [Grand Larceny Auto — Reverse Engineering](security-assessments/reverse-engineering/grand-larceny-auto.md)
-Godot/.NET binary analysis: defeating Confuser obfuscation and breaking a flawed SHA-256 key-derivation scheme.
-
----
-
-## 📂 Portfolio Structure
-
-### 🔓 [Active Directory Assessments](security-assessments/active-directory-assessments)
-AD enumeration and domain-compromise write-ups.
+### 🖥️ [Active Directory Assessments](security-assessments/active-directory-assessments)
+- [SoupeDecode 01 — RID Brute → Spray → Kerberoasting → PtH](security-assessments/active-directory-assessments/soupedecode-01.md)
 
 ### 🌐 [Network Penetration Testing](security-assessments/network-penetration-testing)
-Internal/external network and infrastructure boxes.
+- [HTB: Connected — FreePBX Pre-Auth SQLi → Webshell → Root](security-assessments/network-penetration-testing/htb-connected.md)
 
 ### 🖥️ [Web Application Assessments](security-assessments/web-application-assessments)
-Web app and API vulnerability chains, including CVE reproductions.
+- [All in One — LFI → Admin → Reverse Shell → PrivEsc](security-assessments/web-application-assessments/all-in-one.md)
+- [Fowsniff — Pastebin Dump → POP3 → SSH → MOTD Root](security-assessments/web-application-assessments/fowsniff.md)
+- [Whiterose — IDOR → EJS SSTI → RCE](security-assessments/web-application-assessments/whiterose.md)
+- [Billing — CVE-2023-30258 Pre-Auth RCE → fail2ban PrivEsc](security-assessments/web-application-assessments/billing-cve-2023-30258.md)
+- [Bricks Heist — CVE-2024-25600 WordPress RCE + Forensics](security-assessments/web-application-assessments/bricks-heist-cve-2024-25600.md)
+- [Mr. Robot — robots.txt → WordPress → Theme Shell → Root](security-assessments/web-application-assessments/mr-robot.md)
+- [Pickle Rick — Web Shell → sudo NOPASSWD → Root](security-assessments/web-application-assessments/pickle-rick.md)
 
 ### 🧩 [Reverse Engineering](security-assessments/reverse-engineering)
-Binary analysis and obfuscation-defeat write-ups.
+- [Grand Larceny Auto — Godot/.NET Confuser Defeat + Crypto Flaw](security-assessments/reverse-engineering/grand-larceny-auto.md)
+
+### 🕵️ [OSINT / DFIR](security-assessments/osint-investigations)
+- [Have a Break — Email Headers, Geolocation, Log Analysis](security-assessments/osint-investigations/have-a-break.md)
+
+### ☁️ [Cloud / DNS](security-assessments/cloud-security)
+- [TakeOver — Subdomain Enumeration → SSL SAN Leak → S3 Takeover](security-assessments/cloud-security/takeover.md)
 
 ### 📜 [Certifications](certifications)
-Credentials in progress and completed study.
 
 ### 🐛 [Bug Bounty](bug-bounty)
-Live-scope findings and disclosure activity.
 
 ---
 
@@ -73,9 +61,9 @@ Live-scope findings and disclosure activity.
 
 ## 🛠️ Technical Arsenal
 
-**Testing areas:** Active Directory, Web Application Security, IoT/Embedded, OSINT, Reverse Engineering
-**Tools:** BloodHound, subfinder, ffuf, feroxbuster, Burp Suite, Metasploit, mosquitto_sub
-**OS:** Kali Linux, Ubuntu, Windows Server
+**Testing areas:** Active Directory, Web Application Security, IoT/Embedded, OSINT, Reverse Engineering  
+**Tools:** BloodHound, subfinder, ffuf, feroxbuster, Burp Suite, Metasploit, mosquitto_sub  
+**OS:** Kali Linux, Ubuntu, Windows Server  
 **Scripting:** Python, Bash
 
 *(See [technical-competencies.md](technical-competencies.md) for the full breakdown.)*
