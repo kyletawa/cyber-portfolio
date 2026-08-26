@@ -1,131 +1,99 @@
-# Tawanda Kyle Chihata
-## Cybersecurity & IT Specialist | Cape Town, South Africa
+# Offensive Security Portfolio
 
-[![GitHub followers](https://img.shields.io/github/followers/kyletawa?style=social)](https://github.com/kyletawa)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/tawandachihata)
-[![Twitter](https://img.shields.io/badge/Twitter-@KyleChihata-blue?logo=twitter)](https://twitter.com/KyleChihata)
+## IT Support → Offensive Security | CTF & Bug Bounty Write-ups
 
----
+**Kyle (Tawanda Chihata)** | *IT Support Specialist | Founder, CoreSec Group | Transitioning into Penetration Testing*
 
-## About Me
-
-I'm a cybersecurity and IT professional focused on offensive security, defensive systems, and practical IT support. I build secure systems, analyze vulnerabilities, and document real-world security work through CTFs, labs, and tools.
-
-- Offensive security: penetration testing, reconnaissance, exploitation labs
-- Defensive security: hardening, monitoring, incident response fundamentals
-- IT support: help desk, systems administration, networking
-- Development: scripting, automation, tool building
-
-I believe in hands-on learning — breaking things safely, documenting findings, and sharing knowledge.
+[← About Me](about-me.md) · [Technical Competencies](technical-competencies.md) · [Blog](https://tawandablog.netlify.app) · [Full Portfolio Site](https://tawandachihata.netlify.app)
 
 ---
 
-## Skills & Tools
+## 🎯 Focus Areas
 
-### Cybersecurity
-- Penetration Testing / Ethical Hacking
-- Network Scanning & Enumeration
-- Vulnerability Assessment
-- CTF Competitions (THM, HTB)
-- Web Application Security
-- Linux Security & Hardening
-- Information Gathering / OSINT
-
-### IT & Systems
-- Linux Administration (Ubuntu/Debian)
-- Windows Support & Troubleshooting
-- Networking (TCP/IP, DNS, VPNs)
-- Help Desk / Desktop Support
-- System Monitoring & Logging
-
-### Tools & Technologies
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-000000?style=flat-square&logo=nmap&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-006778?style=flat-square&logo=metasploit&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6F00?style=flat-square&logo=burp-suite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+- **Active Directory Attacks** — enumeration, Kerberoasting, Pass-the-Hash
+- **Web Application Security** — IDOR, SSTI, LFI, JWT/auth flaws, SQLi
+- **Vulnerability Research** — CVE reproduction & exploitation
+- **OSINT & Reconnaissance**
+- **Reverse Engineering** — .NET/Godot binaries, obfuscation defeat
+- **Bug Bounty** — live-scope vulnerability disclosure (Bugcrowd)
 
 ---
 
-## Certifications
+## 🔥 Featured Write-ups
 
-- CompTIA A+ — IT support, hardware, networking fundamentals
-- CompTIA Network+ — network infrastructure, troubleshooting
-- CompTIA Security+ — cybersecurity fundamentals, risk management
-- *(Additional certifications in progress)*
+### [SoupeDecode 01 — Active Directory Compromise](security-assessments/active-directory-assessments/soupedecode-01.md)
+First full AD box completed. **Attack chain:** RID brute force → username-as-password spray → Kerberoasting → Pass-the-Hash.
 
----
+### [Whiterose — Web Attack Chain](security-assessments/web-application-assessments/whiterose.md)
+**Attack chain:** IDOR → EJS Server-Side Template Injection (SSTI) → RCE.
 
-## Projects & Tools
+### [Billing — CVE-2023-30258 Exploitation](security-assessments/web-application-assessments/billing-cve-2023-30258.md)
+MagnusBilling pre-auth command injection, escalated via fail2ban misconfiguration.
 
-### [pentest-toolkit](https://github.com/kyletawa/pentest-toolkit)
-Custom penetration testing and reconnaissance tooling for CTFs and authorized assessments.
+### [Bricks Heist — CVE-2024-25600 (WordPress RCE)](security-assessments/web-application-assessments/bricks-heist-cve-2024-25600.md)
+WordPress plugin RCE, followed by cryptominer-infection forensics on the compromised host.
 
-### [coresec-group-website](https://github.com/kyletawa/coresec-group-website)
-Company website for CoreSec Group — secure systems, IT support, and consulting.
+### [HTB: Connected — FreePBX CVE-2025-57819](security-assessments/network-penetration-testing/htb-connected.md)
+Pre-auth SQL injection → cron-based webshell → `fwconsole` privilege escalation. First box rooted end-to-end by an autonomous pentesting agent I built and operate (Hermes/Selene).
 
-### [kyle-exe-blog](https://github.com/kyletawa/kyle-exe-blog)
-Personal blog with CTF writeups, cybersecurity tutorials, and IT field notes.
-
-### [kyle-portfolio-3d](https://github.com/kyletawa/kyle-portfolio-3d)
-Interactive 3D portfolio website with gallery card visuals.
+### [Grand Larceny Auto — Reverse Engineering](security-assessments/reverse-engineering/grand-larceny-auto.md)
+Godot/.NET binary analysis: defeating Confuser obfuscation and breaking a flawed SHA-256 key-derivation scheme.
 
 ---
 
-## Home Lab & Labs
+## 📂 Portfolio Structure
 
-I maintain a home lab environment for practical cybersecurity training:
+### 🔓 [Active Directory Assessments](security-assessments/active-directory-assessments)
+AD enumeration and domain-compromise write-ups.
 
-- Virtual machines running Kali Linux, Ubuntu, Windows
-- Network segmentation with VLANs and firewalls
-- Active Directory lab for privilege escalation practice
-- CTF machines and vulnerable applications
-- DNS, DHCP, and VPN services
+### 🌐 [Network Penetration Testing](security-assessments/network-penetration-testing)
+Internal/external network and infrastructure boxes.
 
-This portfolio documents select lab work and findings.
+### 🖥️ [Web Application Assessments](security-assessments/web-application-assessments)
+Web app and API vulnerability chains, including CVE reproductions.
 
----
+### 🧩 [Reverse Engineering](security-assessments/reverse-engineering)
+Binary analysis and obfuscation-defeat write-ups.
 
-## CTF Writeups & Research
+### 📜 [Certifications](certifications)
+Credentials in progress and completed study.
 
-Browse my writeups in the [writeups/](writeups/) directory. Topics include:
-
-- Web application exploitation
-- Network forensics
-- Cryptography challenges
-- OSINT investigations
-- Privilege escalation
-
-> **Note:** Flags and sensitive data are redacted in published writeups per responsible disclosure practice.
+### 🐛 [Bug Bounty](bug-bounty)
+Live-scope findings and disclosure activity.
 
 ---
 
-## GitHub Stats
+## 📜 Certifications
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=kyletawa&show_icons=true&count_private=true)
-
----
-
-## Contact
-
-- **Email:** kylechihata@gmail.com
-- **LinkedIn:** [tawandachihata](https://linkedin.com/in/tawandachihata)
-- **GitHub:** [kyletawa](https://github.com/kyletawa)
-- **Twitter:** [@KyleChihata](https://twitter.com/KyleChihata)
-- **Location:** Cape Town, South Africa
+- **eJPT** — in progress
+- **CompTIA A+** — study completed
+- Evaluated **Security+** as a next step
 
 ---
 
-## Visitor Count
+## 🛠️ Technical Arsenal
 
-![Visitor count](https://profile-counter.glitch.me/kyletawa/count.svg)
+**Testing areas:** Active Directory, Web Application Security, IoT/Embedded, OSINT, Reverse Engineering
+**Tools:** BloodHound, subfinder, ffuf, feroxbuster, Burp Suite, Metasploit, mosquitto_sub
+**OS:** Kali Linux, Ubuntu, Windows Server
+**Scripting:** Python, Bash
+
+*(See [technical-competencies.md](technical-competencies.md) for the full breakdown.)*
 
 ---
 
-*Built with focus, documented with care. Always learning.*
+## 🐛 Bug Bounty Highlights
+
+- **Bugcrowd** (handle: `kylec@bugcrowdninja.com`) — accepted **P3** against Code.org (admin route enumeration + Rails debug-mode disclosure)
+- Reviewed CRLF injection and SSRF reports for LaunchDarkly
+
+Full list: [bug-bounty/README.md](bug-bounty/README.md)
+
+---
+
+## 📫 Connect
+
+- Blog / write-ups: [tawandablog.netlify.app](https://tawandablog.netlify.app)
+- Portfolio site: [tawandachihata.netlify.app](https://tawandachihata.netlify.app)
+- LinkedIn / X: linked from portfolio site
+- Company: [CoreSec Group (Pty) Ltd](https://tawandachihata.netlify.app)
