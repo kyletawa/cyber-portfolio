@@ -119,7 +119,7 @@ class Program {
 $ dotnet run
 # Output:
 # VAULT UNSEALED
-# [REDACTED]
+# THM{[REDACTED]}
 ```
 
 ### Step 5 — Red herring: CheatConsole
@@ -127,7 +127,7 @@ $ dotnet run
 There's a `CheatConsole.Submit()` method that checks for code `"L0SV4NT0S247"` and returns:
 
 ```
-[REDACTED]
+THM{[REDACTED]}
 ```
 
 This is a **decoy flag**. The actual challenge flag comes from the vault decryption path only.
@@ -137,7 +137,7 @@ This is a **decoy flag**. The actual challenge flag comes from the vault decrypt
 ## The Flag
 
 ```
-[REDACTED]
+THM{[REDACTED]}
 ```
 
 ---
